@@ -1,0 +1,221 @@
+```css
+/* GENERAL PAGE DESIGN */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0B1120;
+    color: #E5E7EB;
+    line-height: 1.5;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #000000, #14213D);
+    color: white;
+    text-align: center;
+    padding: 30px;
+    position: relative;
+    overflow: hidden;
+}
+
+header h1 {
+    animation: appear 2s;
+    margin: 0;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+/* NAVIGATION */
+nav {
+    background: #05080F;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #60A5FA;
+}
+
+/* CONTENT SECTIONS */
+section {
+    padding: 30px;
+    margin: 20px;
+    background: #151F33;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #000000;
+    animation: appear 1.5s;
+    scroll-margin-top: 75px;
+}
+
+h2 {
+    color: #60A5FA;
+}
+
+h3 {
+    color: #93C5FD;
+}
+
+/* FLEXIBLE CARD LAYOUT */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.card {
+    background: #1E293B;
+    color: #E5E7EB;
+    padding: 20px;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 200px;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background: #263750;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+/* BUTTONS */
+button {
+    background: #1D4ED8;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1E40AF;
+}
+
+/* EMERGENCY KIT CHECKLIST */
+#kit label {
+    cursor: pointer;
+}
+
+#kit input[type="checkbox"] {
+    accent-color: #3B82F6;
+}
+
+#kit input[type="checkbox"]:checked + span {
+    text-decoration: line-through;
+}
+
+/* FOOTER */
+footer {
+    background: linear-gradient(135deg, #000000, #14213D);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* EXPLOSION ANIMATION */
+.rock {
+    position: absolute;
+    top: -20px;
+    font-size: 22px;
+    animation: fall 4s linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(250px);
+        opacity: 0;
+    }
+}
+
+/* QUIZ DESIGN */
+.quiz {
+    background: #101A2D;
+    border: 1px solid #334155;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.quiz h3 {
+    color: #60A5FA;
+    margin-top: 0;
+}
+
+.quiz button {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    text-align: left;
+    font-size: 15px;
+    background: #1E293B;
+    color: #E5E7EB;
+    border: 1.5px solid #475569;
+    padding: 11px 12px;
+    transition: 0.3s;
+}
+
+.quiz button:hover {
+    background: #263750;
+    color: #93C5FD;
+}
+
+.result {
+    font-weight: bold;
+    margin-top: 10px;
+    color: #60A5FA;
+}
+
+/* MOBILE LAYOUT */
+@media (max-width: 650px) {
+    header {
+        padding: 25px 14px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        padding: 12px 8px;
+        line-height: 2;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 4px 7px;
+        font-size: 14px;
+    }
+
+    section {
+        margin: 12px;
+        padding: 22px 17px;
+    }
+
+    .card {
+        min-width: 100%;
+        box-sizing: border-box;
+    }
+}
+```

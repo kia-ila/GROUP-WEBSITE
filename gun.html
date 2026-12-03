@@ -1,0 +1,615 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>School Shooting Safety Guide</title>
+
+    <link rel="stylesheet" href="gun.css">
+
+    <style>
+        /* LIMITED FALLING EXPLOSION ANIMATION */
+
+        header {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .fire-rain {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .fire-rain span {
+            position: absolute;
+            top: -30px;
+            font-size: 22px;
+            animation: fireFall 5s linear infinite;
+            opacity: 0.7;
+        }
+
+        .fire-rain span:nth-child(1) {
+            left: 5%;
+            animation-delay: 0s;
+        }
+
+        .fire-rain span:nth-child(2) {
+            left: 15%;
+            animation-delay: 2s;
+        }
+
+        .fire-rain span:nth-child(3) {
+            left: 25%;
+            animation-delay: 1s;
+        }
+
+        .fire-rain span:nth-child(4) {
+            left: 35%;
+            animation-delay: 3s;
+        }
+
+        .fire-rain span:nth-child(5) {
+            left: 45%;
+            animation-delay: 0.5s;
+        }
+
+        .fire-rain span:nth-child(6) {
+            left: 55%;
+            animation-delay: 2.5s;
+        }
+
+        .fire-rain span:nth-child(7) {
+            left: 65%;
+            animation-delay: 1.5s;
+        }
+
+        .fire-rain span:nth-child(8) {
+            left: 75%;
+            animation-delay: 4s;
+        }
+
+        .fire-rain span:nth-child(9) {
+            left: 85%;
+            animation-delay: 1s;
+        }
+
+        .fire-rain span:nth-child(10) {
+            left: 95%;
+            animation-delay: 3.5s;
+        }
+
+        .fire-rain span:nth-child(11) {
+            left: 40%;
+            animation-delay: 5s;
+        }
+
+        .fire-rain span:nth-child(12) {
+            left: 90%;
+            animation-delay: 2s;
+        }
+
+        @keyframes fireFall {
+            0% {
+                transform: translateY(-30px) rotate(0deg);
+                opacity: 0;
+            }
+
+            15% {
+                opacity: 0.7;
+            }
+
+            100% {
+                transform: translateY(220px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* KEEP HEADER TEXT ABOVE ANIMATION */
+
+        header h1,
+        header p {
+            position: relative;
+            z-index: 2;
+        }
+
+        @media (max-width: 650px) {
+            .fire-rain span {
+                font-size: 16px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .fire-rain span {
+                animation: none;
+                display: none;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+    <!-- FALLING EXPLOSION EMOJI ANIMATION -->
+    <div class="fire-rain">
+        <span>💥</span>
+        <span>💥</span>
+        <span>💥</span>
+        <span>💥</span>
+        <span>💥</span>
+        <span>💥</span>
+        <span>💥</span>
+        <span>💥</span>
+        <span>💥</span>
+        <span>💥</span>
+        <span>💥</span>
+        <span>💥</span>
+    </div>
+
+    <h1>SCHOOL SHOOTING SAFETY GUIDE</h1>
+    <p>Be Prepared. Stay Alert. Stay Safe.</p>
+
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="HOME.html">Home</a>
+    <a href="#about">About</a>
+    <a href="#before">Before</a>
+    <a href="#during">During</a>
+    <a href="#after">After</a>
+    <a href="#kit">Emergency Kit</a>
+    <a href="#quiz">Quiz</a>
+</nav>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+    <h2>What is a School Shooting?</h2>
+
+    <p>
+        A school shooting is a serious emergency involving gunfire
+        within a school or its surroundings. It can put the lives
+        of students, teachers, and school staff in danger.
+        Knowing the proper safety procedures before, during,
+        and after an emergency can help protect lives.
+    </p>
+</section>
+
+<!-- BEFORE -->
+<section id="before">
+    <h2>Before an Emergency</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>Know School Emergency Procedures</h3>
+            <p>
+                Familiarize yourself with your school's
+                emergency plans and safety instructions.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Know Your Trusted Adults</h3>
+            <p>
+                Identify teachers, school staff, and other
+                trusted adults you can approach for help.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Stay Alert</h3>
+            <p>
+                Report suspicious behavior or threats
+                to a trusted adult or school authority.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Participate in Safety Drills</h3>
+            <p>
+                Take school safety drills seriously
+                and listen carefully to instructions.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- DURING -->
+<section id="during">
+    <h2>During a School Shooting</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>Stay Calm and Listen</h3>
+            <p>
+                Stay as calm as possible and follow
+                instructions from school authorities
+                and emergency responders.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Follow Emergency Instructions</h3>
+            <p>
+                Follow your school's established emergency
+                procedures. Move away from danger when
+                it is safe to do so.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Keep Quiet and Stay Alert</h3>
+            <p>
+                If instructed to shelter in place,
+                remain quiet and follow the directions
+                of your teacher or school staff.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Do Not Investigate</h3>
+            <p>
+                Never approach the dangerous situation
+                or attempt to find out what is happening.
+                Leave emergency response to authorities.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- AFTER -->
+<section id="after">
+    <h2>After a School Shooting</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>Wait for Official Instructions</h3>
+            <p>
+                Remain in a designated safe area until
+                authorities say it is safe to leave.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Contact Your Family</h3>
+            <p>
+                Once permitted, inform your family
+                that you are safe and follow the school's
+                reunification procedures.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Seek Medical Assistance</h3>
+            <p>
+                Report injuries or medical concerns
+                to emergency responders immediately.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Ask for Emotional Support</h3>
+            <p>
+                Talk to a trusted adult, counselor,
+                or family member if you need help
+                processing the experience.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- EMERGENCY KIT -->
+<section id="kit">
+    <h2>Emergency Preparedness Checklist</h2>
+
+    <p>Check the supplies you already have prepared:</p>
+
+    <div class="container">
+
+        <div class="card">
+            <label>
+                <input type="checkbox">
+                <span>Drinking Water</span>
+            </label>
+        </div>
+
+        <div class="card">
+            <label>
+                <input type="checkbox">
+                <span>First Aid Kit</span>
+            </label>
+        </div>
+
+        <div class="card">
+            <label>
+                <input type="checkbox">
+                <span>Flashlight</span>
+            </label>
+        </div>
+
+        <div class="card">
+            <label>
+                <input type="checkbox">
+                <span>Extra Batteries</span>
+            </label>
+        </div>
+
+        <div class="card">
+            <label>
+                <input type="checkbox">
+                <span>Whistle</span>
+            </label>
+        </div>
+
+        <div class="card">
+            <label>
+                <input type="checkbox">
+                <span>Emergency Contact Information</span>
+            </label>
+        </div>
+
+    </div>
+</section>
+
+<!-- SCHOOL SHOOTING SAFETY QUIZ -->
+<section id="quiz">
+
+    <h2>School Shooting Safety Quiz</h2>
+
+    <p>
+        Test your knowledge! Choose the correct answer
+        for each question.
+    </p>
+
+    <div class="quiz">
+        <h3>1. What should you do if you hear gunfire at school?</h3>
+
+        <button onclick="checkAnswer(1, 0, this)">
+            A. Investigate where the sound came from
+        </button>
+
+        <button onclick="checkAnswer(1, 1, this)">
+            B. Follow emergency procedures and seek safety
+        </button>
+
+        <button onclick="checkAnswer(1, 2, this)">
+            C. Ignore the situation
+        </button>
+
+        <p class="result" id="result1"></p>
+    </div>
+
+    <div class="quiz">
+        <h3>2. Who should you listen to during an emergency?</h3>
+
+        <button onclick="checkAnswer(2, 0, this)">
+            A. Random people online
+        </button>
+
+        <button onclick="checkAnswer(2, 1, this)">
+            B. Your classmates only
+        </button>
+
+        <button onclick="checkAnswer(2, 2, this)">
+            C. School authorities and emergency responders
+        </button>
+
+        <p class="result" id="result2"></p>
+    </div>
+
+    <div class="quiz">
+        <h3>3. What should you do if your school conducts a safety drill?</h3>
+
+        <button onclick="checkAnswer(3, 0, this)">
+            A. Take it seriously and follow instructions
+        </button>
+
+        <button onclick="checkAnswer(3, 1, this)">
+            B. Ignore the teacher
+        </button>
+
+        <button onclick="checkAnswer(3, 2, this)">
+            C. Leave the activity
+        </button>
+
+        <p class="result" id="result3"></p>
+    </div>
+
+    <div class="quiz">
+        <h3>4. Should you investigate a dangerous situation at school?</h3>
+
+        <button onclick="checkAnswer(4, 0, this)">
+            A. Yes, to find out what happened
+        </button>
+
+        <button onclick="checkAnswer(4, 1, this)">
+            B. Yes, if your friends are nearby
+        </button>
+
+        <button onclick="checkAnswer(4, 2, this)">
+            C. No, leave it to emergency responders
+        </button>
+
+        <p class="result" id="result4"></p>
+    </div>
+
+    <div class="quiz">
+        <h3>5. What should you do after the emergency?</h3>
+
+        <button onclick="checkAnswer(5, 0, this)">
+            A. Leave without permission
+        </button>
+
+        <button onclick="checkAnswer(5, 1, this)">
+            B. Wait for official instructions
+        </button>
+
+        <button onclick="checkAnswer(5, 2, this)">
+            C. Return to the affected area
+        </button>
+
+        <p class="result" id="result5"></p>
+    </div>
+
+    <div class="quiz">
+        <h3>6. What should you do if a classmate needs medical help?</h3>
+
+        <button onclick="checkAnswer(6, 0, this)">
+            A. Ignore the situation
+        </button>
+
+        <button onclick="checkAnswer(6, 1, this)">
+            B. Approach danger without permission
+        </button>
+
+        <button onclick="checkAnswer(6, 2, this)">
+            C. Inform emergency responders when safe
+        </button>
+
+        <p class="result" id="result6"></p>
+    </div>
+
+    <div class="quiz">
+        <h3>7. What is the emergency hotline in the Philippines?</h3>
+
+        <button onclick="checkAnswer(7, 0, this)">
+            A. 911
+        </button>
+
+        <button onclick="checkAnswer(7, 1, this)">
+            B. 123
+        </button>
+
+        <button onclick="checkAnswer(7, 2, this)">
+            C. 000
+        </button>
+
+        <p class="result" id="result7"></p>
+    </div>
+
+    <br>
+
+    <button onclick="showScore()">SUBMIT QUIZ</button>
+
+    <button onclick="resetQuiz()">TRY AGAIN</button>
+
+    <h3 id="score"></h3>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p><strong>SCHOOL SHOOTING SAFETY GUIDE</strong></p>
+    <p>Preparedness, awareness, and safety can help protect lives.</p>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+
+    const answers = {
+        1: 1,
+        2: 2,
+        3: 0,
+        4: 2,
+        5: 1,
+        6: 2,
+        7: 0
+    };
+
+    let score = 0;
+    let completed = [];
+
+    function checkAnswer(question, choice, button) {
+
+        if (completed.includes(question)) {
+            return;
+        }
+
+        completed.push(question);
+
+        const result = document.getElementById("result" + question);
+
+        if (choice === answers[question]) {
+
+            score++;
+
+            result.textContent = "Correct! Great job!";
+            result.style.color = "#188038";
+
+        } else {
+
+            result.textContent =
+                "Incorrect. Remember the correct safety procedure.";
+            result.style.color = "#D32F2F";
+
+        }
+
+        const buttons = button.parentElement.querySelectorAll("button");
+
+        buttons.forEach(btn => {
+            btn.disabled = true;
+            btn.style.opacity = "0.7";
+            btn.style.cursor = "not-allowed";
+        });
+
+        button.style.opacity = "1";
+    }
+
+    function showScore() {
+
+        if (completed.length < 7) {
+            document.getElementById("score").textContent =
+                "Please answer all 7 questions first!";
+            return;
+        }
+
+        document.getElementById("score").textContent =
+            "Your Score: " + score + " / 7";
+    }
+
+    function resetQuiz() {
+
+        score = 0;
+        completed = [];
+
+        for (let i = 1; i <= 7; i++) {
+
+            document.getElementById("result" + i).textContent = "";
+
+            const quiz =
+                document.getElementById("result" + i).parentElement;
+
+            const buttons = quiz.querySelectorAll("button");
+
+            buttons.forEach(btn => {
+                btn.disabled = false;
+                btn.style.opacity = "1";
+                btn.style.cursor = "pointer";
+            });
+        }
+
+        document.getElementById("score").textContent = "";
+    }
+
+</script>
+
+</body>
+</html>

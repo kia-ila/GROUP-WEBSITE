@@ -1,0 +1,219 @@
+/* GENERAL PAGE DESIGN - Flood Guide layout with the original earthquake colors */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #e6dca1;
+    color: #14243a;
+    line-height: 1.5;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #5c2b0c, #b45309);
+    color: white;
+    text-align: center;
+    padding: 30px;
+    position: relative;
+    overflow: hidden;
+}
+
+header h1 {
+    animation: appear 2s;
+    margin: 0;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+/* NAVIGATION - same structure as the Flood Guide */
+nav {
+    background: #3f1e0b;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #fcd89d;
+}
+
+/* CONTENT SECTIONS */
+section {
+    padding: 30px;
+    margin: 20px;
+    background: #fffdf9;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #c7b98c;
+    animation: appear 1.5s;
+    scroll-margin-top: 75px;
+}
+
+h2 {
+    color: #9a4b0b;
+}
+
+h3 {
+    color: #78350f;
+}
+
+/* FLEXIBLE CARD LAYOUT - same as the Flood Guide */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.card {
+    background: #f8edcf;
+    padding: 20px;
+    border: 1px solid #e7d3a5;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 200px;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background: #f2dfb5;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+/* BUTTONS */
+button {
+    background: #b45309;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #78350f;
+}
+
+/* EMERGENCY KIT CHECKLIST */
+#kit label {
+    cursor: pointer;
+}
+
+#kit input[type="checkbox"] {
+    accent-color: #b45309;
+}
+
+#kit input[type="checkbox"]:checked + span {
+    text-decoration: line-through;
+}
+
+/* FOOTER */
+footer {
+    background: linear-gradient(135deg, #5c2b0c, #b45309);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* FALLING ROCK ANIMATION */
+.rock {
+    position: absolute;
+    top: -20px;
+    font-size: 22px;
+    animation: fall 4s linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(250px);
+        opacity: 0;
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* QUIZ DESIGN */
+.quiz h3 {
+    color: #78350f;
+    margin-top: 0;
+}
+
+.quiz button {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    text-align: left;
+    font-size: 15px;
+    background: #f8f1df;
+    color: #452408;
+    border: 1.5px solid #d6bb8b;
+    padding: 11px 12px;
+}
+
+.quiz button:hover {
+    background: #f2dfb5;
+    color: #452408;
+}
+
+.result {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* MOBILE LAYOUT */
+@media (max-width: 650px) {
+    header {
+        padding: 25px 14px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        padding: 12px 8px;
+        line-height: 2;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 4px 7px;
+        font-size: 14px;
+    }
+
+    section {
+        margin: 12px;
+        padding: 22px 17px;
+    }
+
+    .card {
+        min-width: 100%;
+        box-sizing: border-box;
+    }
+}
